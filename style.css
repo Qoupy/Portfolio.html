@@ -162,7 +162,6 @@ nav {
 }
 
 .nav-button {
-    position: right;
     text-align: center;
     align-content: center;
     background-color: var(--color-charcoal);
@@ -530,8 +529,10 @@ footer {
     }
 
     .wip-page-container img {
-        display: flex;
-        justify-self:anchor-center;
+        display: block;
+        margin-inline: auto;
+        max-width: 100%;
+        height: auto;
     }
 
 }
@@ -585,6 +586,11 @@ footer {
         align-items: center;
     }
 
+    .bento-horizontal {
+        gap: 17px;
+
+    }
+
     .rectangle-img-lg {
         height: auto;
         max-width: 100%;
@@ -601,7 +607,7 @@ footer {
         align-items: center;
         background-color: var(--color-beige);
         width: 100%;
-        min-height: 830px;
+        min-height: 670px;
         height: auto;
     }
 
@@ -610,7 +616,7 @@ footer {
         justify-content: center;
         align-items: center;
         width: 100%;
-        min-height: 830px;
+        min-height: 670px;
         height: auto;
     }
 
