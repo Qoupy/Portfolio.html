@@ -17,9 +17,7 @@
         
         <nav>
 
-            <div>
-                <img class="nav-logo" src="images/qoupy.png">
-            </div>
+            <img class="nav-logo" src="images/qoupy.png">
 
             <ul class="nav-links">
 
@@ -28,10 +26,9 @@
                 <li><a href="currentprojects.html">Current Projects</a></li>
                 <li><a href="mailto:quinncrough@gmail.com">Contact Me</a></li>
                 
-                
             </ul>
 
-            <div style="display:flex;">
+            <div class="row-nav">
                 
                 <div class="nav-button">
 
@@ -41,7 +38,7 @@
                 
                 <div class="nav-button">
 
-                    <img class="icon" src="images/search-icon.svg">
+                    <!--<img class="icon" src="images/search-icon.svg"> -->
 
                 </div>
 
@@ -49,22 +46,19 @@
             
         </nav>
         
-        <header>
+        <header class="container">
                 
-            <h1>2026</h1>
+            <h1>2026<br>Portfolio</h1>
                 
-            <h1>Portfolio</h1>
-            
-            <div class="textbox-header">
-                
+            <div class="heading-group">
+                    
                 <h2>Welcome</h2>
                 <h3>Thanks for being here.</h3>
-                
-                <p>
+      
+            </div>
+            <p>
                     Below you'll find information and links to past, and current professional projects.
-                </p>
-                
-            </div> 
+            </p>
             
         </header>
 
@@ -72,34 +66,36 @@
 
         <main>
             
-            <section class="section-resume">
+            <section class="section section-beige">
                
-                <div class="section-div">
+                <div class="container split">
+
+                    <div class="column">
+
+                        <div class="heading-group">
                     
-                    <h2>Resume</h2>
-                    <h3>Quick summary.</h3>
+                            <h2>Resume</h2>
+                            <h3>Quick summary.</h3>
+
+                            <ul>
+                                <li>Pursuing a Bachelor’s in Computer Science at Western Governors University.</li>
+                                <li>Previous Lead Graphic Designer for BisectHosting.</li>
+                                <li>Keeping busy with passion projects and portfolio pieces.</li>
+                            </ul>
+
+                        </div>
                     
-                    <ul>
-                        <li>Pursuing a Bachelor’s of Computer Science at Western Governors University.</li>
-                        <li>Previous Lead Graphic Designer for BisectHosting.</li>
-                        <li>Keeping busy with passion projects and portfolio pieces.</li>
-                    </ul>
+                        <div class="row">
 
-                        <div class="bento-horizontal">
-
-                            <div style="height: 77px; width: 100%; flex-direction: row; gap:10%;">
-                                
-                                <img src="images/figma-wordmark.svg">
-                                <img src="images/adobe-wordmark.svg">
-                                <img src="images/clickup-wordmark.png">
-
-                            </div>
+                            <img src="images/figma-wordmark.svg">
+                            <img src="images/adobe-wordmark.svg">
+                            <img src="images/clickup-wordmark.png">
 
                         </div>
                         
-                        <div class="bento-horizontal">
+                        <div class="row">
 
-                            <div>
+                            <div class="box-container">
                             
                                 <p><img src="images/star-bullet.svg">HTML</p>
                                 <p><img src="images/star-bullet.svg">CSS</p>
@@ -107,18 +103,21 @@
                             
                             </div>
 
-                            <div style="background-color: #181818;">
+                            <div class="box-container box-container-charcoal">
 
-                                <img style="margin-top: 20px;" src="images/resume-atom.png">
+                                <img class="icon" src="images/resume-atom.png">
                             
-                                <p style="color: #181818; justify-content: center; background-color: #D65A26; height: 36px; margin-block: 20px;">View Resume</p>
+                                <a href="resume.html" class="button-orange">View Resume</a>
                             
                             </div>
 
                         </div>
+                        
+                    </div>
+                    
+                    <img class="section-img" src="images/resume-screen.png">
+                        
                 </div>
-                
-                <img class="section-img" src="images/resume-screen.png">
                    
             </section>
 
@@ -134,30 +133,34 @@
                 
             </div>
 
-            <section class="section-graphic-design">
+            <section class="section section-plain">
                 
-                <div class="section-div">
+                <div class="container">
 
-                    <h2>Graphic Design</h2>
-
-                    <h3>
-                        Material created for an express purpose.
-                    </h3>
-
-                    <div class="bento">
-                    
-                        <div class="bento-vertical-container">
+                    <div class="column">
                         
-                            <img class="square-img" src="images/bisect-one-branding1.png">
-                            <img class="square-img" src="images/bisect-one-branding2.png">
+                            <div class="heading-group">
+                                
+                                <h2>Graphic Design</h2>
+                                <h3>Material created for an express purpose.</h3>
+                                
+                            </div>
+    
+                        <div class="row">
                         
-                        </div>
-                    
-                        <div class="bento-horizontal">
+                            <div class="column">
+                            
+                                <img class="square-img" src="images/bisect-one-branding1.png">
+                                <img class="square-img" src="images/bisect-one-branding2.png">
+                            
+                            </div>
+                        
                             <img class="rectangle-img-lg" src="images/gdc-bisect-exhibitor-profile.png">
+                        
                         </div>
-                    
+
                     </div>
+                        
                 </div>
                 
                 </section>
@@ -169,53 +172,50 @@
                         <img class="arrow-img" src="images/arrow.png">
                     
                     </div>
-
+                    
                     <div class="rivet" style="left: 1280px;"></div>
                     <div class="rivet"></div>
                     <div class="rivet" style="left: 1120px;"></div>
-                    
                     <div class="circle-light"></div>
-
                     <div class="power-button"></div>
-
-                    
-                    
+  
                 </div>
 
-                <section class="section-current-projects">
+                <section class="section section-beige">
                     
-                    <div class="section-div">
+                    <div class="container split">
+
+                        <div class="column">
+
+                            <div class="heading-group">
                     
-                        <h2>Current Projects</h2>
-                        
-                        <h3>
-                            A never ending stream of to-do's.
-                        </h3>
+                                <h2>Current Projects</h2>
+                                <h3>A never ending stream of to-do's.</h3>
+                            
+                            </div>    
 
-                        <div class="bento-vertical-container">
-
-                            <div class="bento-card-beige">
+                            <div class="card">
                                 
                                     <div>
                                         <h3>WarParty</h3>
                                     </div>
                                 
                                     <div>
-                                        <img class="bento-card-img" src="images/warparty-sprites.png">
+                                        <img class="card-img" src="images/warparty-sprites.png">
                                     </div>
                                 
                                     <p>An isometric, pixel art RTS mixed with CCG mechanics (Currently in development).</p>
 
                             </div>
 
-                            <div class="bento-card-charcoal">
+                            <div class="card card-charcoal">
                                 
                                     <div>
                                         <h3>Portfolio</h3>
                                     </div>
                                 
                                     <div>
-                                        <img class="bento-card-img" src="images/portfolio-art.svg">
+                                        <img class="card-img" src="images/portfolio-art.svg">
                                     </div>
                                 
                                     <p>As an ongoing project, this website is regularly updated and kept current.</p>
@@ -224,9 +224,9 @@
 
                         </div>
                         
-                    </div>
-                            
-                    <img class="section-img" src="images/current-projects-screen.png">
+                        <img class="section-img" src="images/current-projects-screen.png">
+                        
+                    </div>  
 
                 </section>
             
@@ -236,11 +236,11 @@
         
         <footer>
                     
-            <div class="footer-div">
+            <div class="container split">
+
+                <div class="column">
         
-                <div class="bento-vertical-container">
-        
-                    <div class="footer-container">
+                    <div class="footer-pill">
         
                         <div class="footer-label">
         
@@ -250,50 +250,48 @@
         
                         <div class="footer-button"></div> 
                                 
-                            <div class="footer-button">
+                        <div class="footer-button">
         
-                                <a href="mailto:quinncrough@gmail.com"><img src="images/email-icon.svg" style="opacity: 70%; margin-top: 4px;"></a>
+                            <a href="mailto:quinncrough@gmail.com"><img src="images/email-icon.svg" style="opacity: 70%; margin-top: 4px;"></a>
                                     
-                            </div>
-                                
                         </div>
+                    
+                    </div>
                             
-                        <div class="footer-container">
+                    <div class="footer-pill">
         
-                            <div class="footer-label">
+                        <div class="footer-label">
         
-                                <p>Link Up</p>
+                            <p>Link Up</p>
                                     
-                             </div>
+                        </div>
         
                         <div class="footer-button"></div> 
                                 
-                            <div class="footer-button">
+                        <div class="footer-button">
         
-                                <a href="https://www.linkedin.com/in/quinn-crough"><img src="images/linkedin-icon.svg" target="_blank" style="opacity: 70%; margin-top: 4px;"></a>
+                            <a href="https://www.linkedin.com/in/quinn-crough"><img src="images/linkedin-icon.svg" style="opacity: 70%; margin-top: 4px;"></a>
                                     
-                            </div> 
-                                
-                        </div>
-                            
-                        <div class="footer-container">
-        
-                            <div class="footer-label">
-        
-                                <p>Launch Nuke</p>
-                                    
-                            </div>
-        
-                            <div class="footer-button"></div> 
-                                
-                            <div class="footer-button"></div>
-                            
-                        </div>    
+                        </div> 
                                 
                     </div>
+                            
+                    <div class="footer-pill">
         
+                        <div class="footer-label">
+        
+                            <p>Launch Nuke</p>
+                                    
+                        </div>
+        
+                        <div class="footer-button"></div> 
+                                
+                        <div class="footer-button"></div>
+                            
+                    </div>    
+                                
                 </div>
-                        
+     
                 <img class="section-img" src="images/led-crosshair.png" style="height: 340px;">
         
             </div>
