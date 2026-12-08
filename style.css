@@ -201,8 +201,10 @@ main {
 .box-container {
     --card-bg: var(--color-beige);
     --card-fg: var(--color-charcoal);
+    display: flex;
     flex-direction: column;
-    max-width: 200px;
+    width: clamp(140px, 180px, 200px);
+    height: clamp(140px, 180px, 200px);
     justify-content: center;
     align-items:center;
     background-color:var(--card-bg);
