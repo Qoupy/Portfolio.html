@@ -41,11 +41,6 @@
     --charcoal-shadows: drop-shadow(-2px -2px 2px rgba(91, 91, 91, 0.5))
                        drop-shadow(2px 2px 2px rgba(0, 0, 0, 0.5));
 }
-
-*, *::before, *::after {
-    box-sizing: border-box;
-}
-
 /*---------------- Primitive Components ----------------*/
 
 h1, h2, h3 {
@@ -136,6 +131,10 @@ main {
     align-items: center;
 }
 
+.split > * {
+    min-width: 0;
+}
+
 /*---------------- Sections ----------------*/
 
 .section {
@@ -202,10 +201,8 @@ main {
 .box-container {
     --card-bg: var(--color-beige);
     --card-fg: var(--color-charcoal);
-    display: flex;
     flex-direction: column;
-    width: 200px;
-    height: 200px;
+    max-width: 200px;
     justify-content: center;
     align-items:center;
     background-color:var(--card-bg);
@@ -256,7 +253,6 @@ main {
 
 .heading-group {
     display: flex;
-    gap: -290px;
     flex-direction: column;
 }
 
@@ -557,7 +553,7 @@ footer {
         align-items: center;
     }
 
-    .row {
+    .section-plain .row {
         flex-direction: column;
         justify-content: center;
         align-items: center;  
@@ -603,11 +599,9 @@ footer {
         text-align: center;
     }
     
-    
     footer {
         flex-direction: column;
         padding-top: 40px;
-        height: 230px;
     }
 
     .footer-container {
